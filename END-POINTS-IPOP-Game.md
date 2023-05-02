@@ -1,4 +1,3 @@
-# END POINTS IPOP Game
 - [Càlcul de la puntuació](#puntuacio)
 - [Informació del ranking](#ranking)
 
